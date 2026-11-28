@@ -42,6 +42,10 @@ npx degit Nuro-Finance/stripe-setup/.claude/skills/stripe-setup .claude/skills/s
 - A test purchase turned the plan on and a cancel turned it off.
 - You know the two things left: ship the app, and (later) move the account to a company if you form one.
 
+## Contributing
+
+This repo is the home of the Stripe setup playbook. Open issues and pull requests here; Neo pulls the skill from this repo, so nothing you merge gets overwritten. Stripe changes its screens and prices often: a PR that brings a step up to date is the most useful kind.
+
 ## More free playbooks
 
 [neo-playbooks](https://github.com/Nuro-Finance/neo-playbooks) lists every free playbook for building with AI agents. Star it to hear about new ones.
